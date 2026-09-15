@@ -11,8 +11,7 @@
   - [Advanced Cards][home]
 ## Navigating SpiritPTCGO features
 ## Reverse Engineering PTCGO
-
-### SpiritPTCGO History & Disclaimers
+## History & Disclaimers
   - TBD...
 
 [home]: https://github.com/Bratah123/Spirit-PTCGO/wiki
