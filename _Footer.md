@@ -1,0 +1,1 @@
+"What we’re losing isn’t just software; we’re losing the cultural context of an entire generation. When a game vanishes, the community and the shared experiences around it vanish too." — _Frank Cifaldi_
