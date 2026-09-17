@@ -15,6 +15,6 @@
   - TBD...
 
 [home]: https://github.com/Bratah123/Spirit-PTCGO/wiki
-[setup]: https://github.com/Bratah123/Spirit-PTCGO/wiki
+[setup]: https://github.com/Bratah123/Spirit-PTCGO/wiki/Setting-Up
 [faq]: https://github.com/Bratah123/Spirit-PTCGO/wiki
 [issues]: https://github.com/Bratah123/Spirit-PTCGO/wiki
