@@ -29,5 +29,6 @@ Follow each step in top-down order!
    assetURL=http://127.0.0.1:8000/
    ```
 
+5. Run the ``Pokemon Trading Card Game Online.exe`` !!
 
 > (Optional) If you would like to do all the steps that ``run.bat`` command does manually, see [instructions here](https://github.com/Bratah123/Spirit-PTCGO#environment-setup)
